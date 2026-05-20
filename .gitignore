@@ -1,0 +1,19 @@
+# Environment Variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+env/
+venv/
+ENV/
+
+# Data
+data/latest_otp.txt
+data/*.log
+
+# IDEs
+.vscode/
+.idea/
